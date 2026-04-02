@@ -1,0 +1,8 @@
+# Don't commit personal settings overrides
+*.bak
+*.tmp
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
